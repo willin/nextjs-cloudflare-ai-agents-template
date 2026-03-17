@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "next-devtools": {
+      "command": "npx",
+      "args": ["-y","next-devtools-mcp@latest"],
+      "description": "Next.js DevTools MCP server for frontend debugging and development"
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@context7/mcp@latest"],
+      "description": "Context7 MCP server for up-to-date library documentation and code examples"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "description": "Playwright MCP server for browser automation and end-to-end testing"
+    }
+  }
+}
